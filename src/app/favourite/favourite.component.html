@@ -1,0 +1,181 @@
+
+<div class="container-fluid">
+  <div class="row vh-100">
+    <!-- Sidebar -->
+    <div class="col-md-3 col-lg-2 bg-light p-0 shadow-sm">
+      <div class="p-3 border-bottom text-center">
+        <div class="avatar mb-2">
+          <img src="" alt="" />
+        </div>
+        <h5 class="fw-semibold">Emilio Verdines</h5>
+      </div>
+
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          <a routerLink="/profile">👤 Profile</a>
+        </li>
+        <li class="list-group-item">
+          <a routerLink="/properties">📋 My Properties</a>
+        </li>
+
+        <li class="list-group-item active-item">
+            <a routerLink="/favourite">❤️ Favorites</a></li>
+        <li class="list-group-item">
+          <a routerLink="/subproperty">➕ Submit Property</a>
+            </li>
+        
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-9 col-lg-10 p-4 bg-white">
+      <!-- Filter -->
+      <div class="card shadow-sm p-3 mb-4">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Filter properties"
+        />
+
+        <!-- Table -->
+        <div class="table-responsive mt-4">
+          <table class="table align-middle">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Title</th>
+                <th>Remove</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td colspan="4" class="text-center text-muted py-5">
+                  No data available
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pagination -->
+        <div class="d-flex justify-content-end align-items-center mt-3">
+          <span class="me-2">Items per page:</span>
+
+          <select class="form-select w-auto me-4">
+            <option>5</option>
+            <option>10</option>
+            <option>20</option>
+          </select>
+
+          <span class="me-3">0 of 0</span>
+
+          <button class="btn btn-sm btn-light me-1">‹</button>
+          <button class="btn btn-sm btn-light">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer text-white">
+  <div class="container py-5">
+    <!-- Newsletter -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h4 class="fw-bold">SUBSCRIBE OUR NEWSLETTER</h4>
+        <p class="mb-0">Stay up to date with our latest news and properties</p>
+      </div>
+
+      <div class="col-md-6">
+        <div class="input-group">
+          <input
+            type="email"
+            class="form-control"
+            placeholder="Your email address..."
+            [(ngModel)]="newsletterEmail"
+          />
+          <button class="btn btn-primary" (click)="subscribe()">
+            SUBSCRIBE
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-secondary" />
+
+    <!-- Main Footer -->
+    <div class="row mt-4">
+      <!-- Company Info -->
+      <div class="col-md-4">
+        <h3 class="fw-bold mb-3"><i class="bi bi-key"></i> HouseKey</h3>
+
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum
+          perspiciatis cupiditate numquam odio explicabo accusantium deserunt
+          incidunt.
+        </p>
+
+        <p>
+          <i class="bi bi-geo-alt text-primary"></i> 2903 Avenue Z, Brooklyn, NY
+        </p>
+
+        <p><i class="bi bi-telephone text-primary"></i> (+100) 123 456 7890</p>
+
+        <p><i class="bi bi-envelope text-primary"></i> contacthousekey.com</p>
+
+        <p>
+          <i class="bi bi-clock text-primary"></i> Mon - Sun / 9:00AM - 8:00PM
+        </p>
+      </div>
+
+      <!-- Feedback Form -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">FEEDBACK</h4>
+        <p>We want your feedback about everything</p>
+
+        <form (ngSubmit)="submitFeedback()">
+          <input
+            type="email"
+            class="form-control mb-3"
+            placeholder="E-mail"
+            [(ngModel)]="feedback.email"
+            name="email"
+            required
+          />
+
+          <textarea
+            class="form-control mb-3"
+            rows="4"
+            placeholder="Message for us*"
+            [(ngModel)]="feedback.message"
+            name="message"
+            required
+          ></textarea>
+
+          <button class="btn btn-primary">SUBMIT</button>
+        </form>
+      </div>
+
+      <!-- Map -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">OUR LOCATION</h4>
+
+        <iframe
+          src="https://www.google.com/maps?q=Brooklyn,New York&output=embed"
+          width="100%"
+          height="250"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        >
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center py-3 border-top border-secondary">
+    Copyright © 2024 All Rights Reserved
+  </div>
+</footer>

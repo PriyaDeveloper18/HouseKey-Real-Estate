@@ -1,0 +1,99 @@
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <img src="assets/images/logo1.png" alt="logo" id="logo" />
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 montserrat">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/aboutus" routerLinkActive="active-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/mainproperty" routerLinkActive="active-link">Properties</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active-link">Contact Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Pages
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" routerLink="/signup" routerLinkActive="active-link">SignUp</a></li>
+            <li><a class="dropdown-item" routerLink="/register" routerLinkActive="active-link">Register</a></li>
+            <li><a class="dropdown-item" href="#">Pricing</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <p id="fav-edit" routerLink="/favourite" style="cursor: pointer">
+          LogIn
+        </p>
+
+        <button class="btn btn-outline-success" (click)="submit()" type="submit">
+          Submitted
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="container bg-white p-5 rounded shadow-sm">
+  <h2 class="text-center mb-4">Basic</h2>
+
+  <form class="row g-3">
+    <div class="col-12">
+      <div class="form-floating">
+        <input type="text" class="form-control is-invalid-custom" id="titleInput" placeholder="Title*" required />
+        <label for="titleInput">Title*</label>
+      </div>
+    </div>
+
+    <div class="col-12">
+      <div class="form-floating">
+        <textarea class="form-control" placeholder="Description" id="descTextarea" style="height: 150px"></textarea>
+        <label for="descTextarea">Description</label>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="form-floating">
+        <input type="number" class="form-control" id="priceUSD" placeholder="Price ($)" />
+        <label for="priceUSD">Price ($)</label>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="form-floating">
+        <input type="number" class="form-control" id="priceEUR" placeholder="Price (€)" />
+        <label for="priceEUR">Price (€)</label>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="form-floating">
+        <select class="form-select is-invalid-custom" id="propertyType" aria-label="Property Type">
+          <option selected disabled value="">Open this select menu</option>
+          <option value="1">Apartment</option>
+          <option value="2">House</option>
+        </select>
+        <label for="propertyType">Property Type*</label>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="form-floating">
+        <select class="form-select" id="propertyStatus" aria-label="Property Status">
+          <option selected>For Sale</option>
+          <option value="1">For Rent</option>
+        </select>
+        <label for="propertyStatus">Property Status</label>
+      </div>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,174 @@
+.card:hover {
+  box-sizing: border-box;
+  box-shadow: 0px 0px 10px 10px rgba(85, 96, 120, 0.4);
+  transform: scale(1.05);
+  transition: 0.3s ease-in-out;
+}
+
+.footer {
+  background: url("/assets/footer-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+input,
+textarea {
+  background: transparent !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ccc;
+}
+
+.video-section {
+  height: 80vh;
+  overflow: hidden;
+}
+
+.bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.client-content {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#page {
+  color: #212529;
+}
+
+.card-set {
+  box-sizing: border-box;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(85, 96, 120, 0.4);
+  text-align: center;
+  color: black;
+}
+
+.card-set:hover {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.card-set,
+h5 {
+  color: rgb(146, 59, 59);
+  margin-top: 20px;
+}
+
+#service {
+  text-align: center;
+  padding-bottom: 40px;
+  font-size: 40px;
+}
+
+#location,
+#home,
+#list,
+#product {
+  font-size: 50px;
+  color: #198754;
+}
+
+/* Title Underline Effect */
+.section-title {
+  letter-spacing: 1px;
+}
+
+.title-line {
+  width: 80px;
+  height: 3px;
+  background-color: #0d6efd;
+}
+
+/* Card Styling */
+.property-card {
+  min-height: 450px;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Image Navigation Buttons */
+.image-nav .nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  font-size: 2rem;
+  padding: 0 15px;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-btn.prev {
+  left: 10px;
+}
+
+.nav-btn.next {
+  right: 10px;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+  width: 545px;
+}
+
+
+/* Mobile Responsiveness Fix */
+@media (max-width: 991px) {
+  .property-card img {
+    height: 300px !important;
+    width: 100%;
+  }
+}
+
+/* a:hover {
+  background-color: #4e86be77;
+  color: palevioletred;
+  border-radius: 10px;
+
+} */
+.navbar-nav .nav-link {
+  color: gray;
+  /* default color */
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link.active-link {
+  color: green;
+  /* active page ka color */
+  font-weight: bold;
+  border-bottom: 2px solid brown;
+  /* optional underline effect */
+}
+
+#text-green {
+  color: #198754;
+  font-weight: 600;
+  font-size: 45px;
+}

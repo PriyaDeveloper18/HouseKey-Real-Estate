@@ -1,0 +1,25 @@
+<div class="container mt-4">
+  <h2>Edit Property</h2>
+
+  <form [formGroup]="propertyForm">
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input type="text" class="form-control" formControlName="title" />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Published</label>
+      <input
+        type="text"
+        class="form-control"
+        formControlName="published"/>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Price</label>
+      <input type="number" class="form-control" formControlName="price" />
+    </div>
+
+    <button type="submit" (click)="next()" class="btn btn-success">Next</button>
+  </form>
+</div>

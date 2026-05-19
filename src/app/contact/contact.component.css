@@ -1,0 +1,38 @@
+.map{
+    width: 100%;
+}
+.footer {
+  background: url('/assets/footer-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+}
+
+.footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+input, textarea {
+  background: transparent !important;
+  color: rgb(163, 56, 56) !important;
+  border: 1px solid #555 !important;
+}
+
+.navbar-nav .nav-link {
+  color: gray;          /* default color */
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link.active-link {
+  color: green;          /* active page ka color */
+  font-weight: bold;
+  border-bottom: 2px solid brown;  /* optional underline effect */
+}

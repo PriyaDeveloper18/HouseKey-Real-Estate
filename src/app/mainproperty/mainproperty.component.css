@@ -1,0 +1,41 @@
+.footer {
+  background: url("/assets/footer-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+input::placeholder,
+textarea::placeholder {
+  color: #ccc;
+}
+
+.navbar-nav .nav-link {
+  color: gray;          
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link.active-link {
+  color: green;        
+  font-weight: bold;
+  border-bottom: 2px solid brown;  
+}
+h5{
+    color: rgb(146, 59, 59) ;
+}
+ #card h4{
+    color: rgb(59, 181, 59);
+}

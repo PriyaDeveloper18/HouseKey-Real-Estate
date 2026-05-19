@@ -1,0 +1,301 @@
+<nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+        <img src="assets/images/logo1.png" alt="logo" id="logo" />
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 montserrat">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/" routerLinkActive="active-link"
+                        [routerLinkActiveOptions]="{ exact: true }">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/aboutus" routerLinkActive="active-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/mainproperty" routerLinkActive="active-link">Properties</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/contact" routerLinkActive="active-link">Contact Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Pages
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" routerLink="/signup" routerLinkActive="active-link">SignUp</a></li>
+                        <li><a class="dropdown-item" routerLink="/register" routerLinkActive="active-link">Register</a>
+                        </li>
+                        <li><a class="dropdown-item" href="#">Pricing</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <form class="d-flex">
+                <p id="fav-edit" routerLink="/profile" style="cursor: pointer">
+                    LogIn
+                </p>
+
+                <button class="btn btn-outline-success" (click)="submit()" type="submit">
+                    Submitted
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+
+<div class="container-fluid px-4">
+    <div class="row">
+        <div class="col-md-3 border-end">
+            <h5 class="mb-3">Filter Properties</h5>
+            <form action="" (ngSubmit)="submitted()" #contactForm="ngForm">
+                <select class="form-select mb-3" name="property" [(ngModel)]="Property.property">
+                    <option value="" disabled selected>Property Type</option>
+                    <option value="Flat">Flat</option>
+                    <option value="House">House</option>
+                </select>
+
+                <select class="form-select mb-3" name="location" [(ngModel)]="Property.location">
+                    <option value="" disabled selected>Location</option>
+                    <option value="New York">New York</option>
+                    <option value="Los Angeles">Los Angeles</option>
+                </select>
+
+
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="floatEmail" name="email" [(ngModel)]="Property.email"
+                        placeholder="name@example.com">
+                    <label for="floatEmail">Email address</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="number" class="form-control" id="floatPrice" id="price" name="price"
+                        [(ngModel)]="Property.price" placeholder="Price">
+                    <label for="floatPrice">Max Price</label>
+                </div>
+
+
+                <div class="mt-4">
+                    <h6>Features</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" id="air"
+                            name="air" [(ngModel)]="Property.air">
+                        <label class="form-check-label" for="flexCheckDefault">
+
+                            Air Conditioning
+                        </label>
+                    </div>
+                    <br>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="bbq" name="bbq"
+                            [(ngModel)]="Property.Barbeque">
+                        <label class="form-check-label" for="bbq">Barbeque</label>
+                    </div>
+
+                    <br>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="dryer" name="dryer"
+                            [(ngModel)]="Property.Dryer">
+                        <label class="form-check-label" for="dryer">Dryer</label>
+                    </div>
+
+                    <br>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" name="Microwave"
+                            [(ngModel)]="Property.Microwave">
+                        <label class="form-check-label" for="flexCheckDefault">
+                            Microwave
+                        </label>
+                    </div>
+                    <br>
+
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                    <br>
+                </div>
+            </form>
+        </div>
+
+        <div class="col-md-9">
+            <div id="card" class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://housekey.themeseason.com/images/props/flat-1/1-medium.jpg"
+                            class="card-img-top" alt="flat">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Modern and quirky flat</h5>
+                            <p class="text-muted small mb-2">611 W 180th St, New York, NY</p>
+                            <h4 class=" fw-bold">$1,300,000</h4>
+
+                            <div class="mt-3 pt-3 border-top">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Property size</span>
+                                    <span class="fw-bold">2380 ft²</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Bedrooms</span>
+                                    <span class="fw-bold">2</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Bathrooms</span>
+                                    <span class="fw-bold">2</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-muted">Garages</span>
+                                    <span class="fw-bold">1</span>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="material-symbols-outlined text-secondary"
+                                    style="cursor: pointer">favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://housekey.themeseason.com/images/props/office/1-medium.jpg"
+                            class="card-img-top" alt="office">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Centrally located office</h5>
+                            <p class="text-muted small mb-2">1052 W 91st St, Los Angeles, CA</p>
+                            <h4 class=" fw-bold">$6,500/mo</h4>
+
+                            <div class="mt-3 pt-3 border-top">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Property size</span>
+                                    <span class="fw-bold">1500 ft²</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Bedrooms</span>
+                                    <span class="fw-bold">4</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-muted">Bathrooms</span>
+                                    <span class="fw-bold">2</span>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="material-symbols-outlined text-secondary"
+                                    style="cursor: pointer">favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://housekey.themeseason.com/images/props/house-1/1-medium.jpg"
+                            class="card-img-top" alt="house">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Comfortable family house</h5>
+                            <p class="text-muted small mb-2">3rd Ave & James St, Seattle, WA</p>
+                            <h4 class=" fw-bold">$2,550,000</h4>
+
+                            <div class="mt-3 pt-3 border-top">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-muted">Property size</span>
+                                    <span class="fw-bold">2100 ft²</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-muted">Bedrooms</span>
+                                    <span class="fw-bold">3</span>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <span class="material-symbols-outlined text-secondary"
+                                    style="cursor: pointer">favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<br><br>
+<footer class="footer text-white">
+    <div class="container py-5">
+        <!-- Newsletter -->
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <h4 class="fw-bold">SUBSCRIBE OUR NEWSLETTER</h4>
+                <p class="mb-0">Stay up to date with our latest news and properties</p>
+            </div>
+
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Your email address..."
+                        [(ngModel)]="newsletterEmail" />
+                    <button class="btn btn-primary" (click)="subscribe()">
+                        SUBSCRIBE
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-secondary" />
+
+        <!-- Main Footer -->
+        <div class="row mt-4">
+            <!-- Company Info -->
+            <div class="col-md-4">
+                <h3 class="fw-bold mb-3"><i class="bi bi-key"></i> HouseKey</h3>
+
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum
+                    perspiciatis cupiditate numquam odio explicabo accusantium deserunt
+                    incidunt.
+                </p>
+
+                <p>
+                    <i class="bi bi-geo-alt text-primary"></i> 2903 Avenue Z, Brooklyn, NY
+                </p>
+
+                <p><i class="bi bi-telephone text-primary"></i> (+100) 123 456 7890</p>
+
+                <p><i class="bi bi-envelope text-primary"></i> contacthousekey.com</p>
+
+                <p>
+                    <i class="bi bi-clock text-primary"></i> Mon - Sun / 9:00AM - 8:00PM
+                </p>
+            </div>
+
+            <!-- Feedback Form -->
+            <div class="col-md-4">
+                <h4 class="fw-bold mb-3">FEEDBACK</h4>
+                <p>We want your feedback about everything</p>
+
+                <form (ngSubmit)="submitFeedback()">
+                    <input type="email" class="form-control mb-3" placeholder="E-mail" [(ngModel)]="feedback.email"
+                        name="email" required />
+
+                    <textarea class="form-control mb-3" rows="4" placeholder="Message for us*"
+                        [(ngModel)]="feedback.message" name="message" required></textarea>
+
+                    <button class="btn btn-primary">SUBMIT</button>
+                </form>
+            </div>
+
+            <!-- Map -->
+            <div class="col-md-4">
+                <h4 class="fw-bold mb-3">OUR LOCATION</h4>
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28204.517840349625!2d78.04835687431641!3d27.915327700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a4e0c7dba963%3A0x437759f02f96e394!2sOhad%20Homes%20Apartment!5e0!3m2!1sen!2sin!4v1771585881995!5m2!1sen!2sin"
+                    width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="text-center py-3 border-top border-secondary">
+        Copyright © 2024 All Rights Reserved
+    </div>
+</footer>

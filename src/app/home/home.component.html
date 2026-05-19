@@ -1,0 +1,401 @@
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <img src="assets/images/logo1.png" alt="logo" id="logo" />
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 montserrat">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/aboutus" routerLinkActive="active-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/mainproperty" routerLinkActive="active-link">Properties</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active-link">Contact Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Pages
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" routerLink="/signup" routerLinkActive="active-link">SignUp</a></li>
+            <li><a class="dropdown-item" routerLink="/register" routerLinkActive="active-link">Register</a></li>
+            <li><a class="dropdown-item" href="#">Pricing</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <p id="fav-edit" routerLink="/profile" style="cursor: pointer">
+          LogIn
+        </p>
+
+        <button class="btn btn-outline-success" (click)="submit()" type="submit">
+          Submitted
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="video-section">
+  <video class="bg-video" loop autoplay>
+    <source src="assets/videos/video1.mp4" type="video/mp4" />
+  </video>
+
+  <div class="content">
+    <h1 class="hero-title">Find Your Dream Home</h1>
+    <p class="hero-subtitle">Leading Real Estate Company</p>
+
+    <div class="hero-buttons montserrat">
+      <a routerLink="/aboutus" id="btn1" class="btn btn-light">About Us</a>
+      <br />
+      <a routerLink="/contact" id="btn2" class="btn btn-light">Contact</a>
+    </div>
+  </div>
+</div>
+
+<!-- background image  -->
+<div class="px-3">
+  <div class="theme-container">
+    <div class="cardbody">
+      <form #myForm="ngForm" (ngSubmit)="clearbtn(myForm)">
+        <div class="row g-2">
+          <div class="col-md">
+            <div class="form-floating">
+              <select class="form-select F" id="floatingSelectGrid" aria-label="Floating label select example"
+                name="propertytype" [(ngModel)]="propertytype">
+                <option selected>Select Property Types</option>
+                <option value="1">Office</option>
+                <option value="2">House</option>
+                <option value="3">Apartment</option>
+              </select>
+              <label for="floatingSelectGrid">Property Types</label>
+            </div>
+          </div>
+          <div class="col-md">
+            <div class="form-floating">
+              <select name="propertystatus" [(ngModel)]="propertystatus" class="form-select F" id="floatingSelectGrid"
+                aria-label="Floating label select example">
+                <option selected>Select Property Status</option>
+                <option value="1">For Sale</option>
+                <option value="2">For Rent</option>
+                <option value="3">No Fees</option>
+              </select>
+              <label for="floatingSelectGrid">Works with selects</label>
+            </div>
+          </div>
+        </div>
+        <button id="clearbtn" type="submit" class="btn btn-success">
+          Clear
+        </button>
+        <button id="adbtn" type="submit" class="btn btn-primary">
+          Advanced
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+<br /><br /><br /><br />
+<div class="container montserrat">
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="card">
+        <img class="card-img-top" src="https://housekey.themeseason.com/images/props/flat-1/1-medium.jpg" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Modern and quirky flat</h4>
+          <p class="card-text">611 W 180th St, New York, NY 10033, USA</p>
+        </div>
+        <h5>$1,300,000</h5>
+        <span class="property-text">Property size</span><span class="feet-text"> 2380ft² </span>
+        <span class="property-text">Bedrooms</span><span class="feet-text">2 </span>
+        <span class="property-text">Bathrooms</span><span class="feet-text"> 2 </span>
+        <span class="property-text">Garages</span><span class="feet-text">1</span>
+        <span (click)="fav()" class="material-symbols-outlined" style="cursor: pointer">
+          favorite
+        </span>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="card">
+        <img class="card-img-top" src="https://housekey.themeseason.com/images/props/office/1-medium.jpg" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Centrally located office</h4>
+          <p class="card-text">1052 W 91st St, Los Angeles, CA 90044, USA</p>
+        </div>
+        <h5>$6,500 /month</h5>
+        <span class="property-text">Property size </span><span class="feet-text"> 1500ft²</span>
+        <span class="property-text">Bedrooms </span><span class="feet-text"> 4</span>
+        <span class="property-text">Bathrooms</span><span class="feet-text"> 2</span>
+        <span class="property-text">Garages</span><span class="feet-text"> 2</span>
+        <span (click)="fav()" class="material-symbols-outlined" style="cursor: pointer">
+          favorite
+        </span>
+      </div>
+    </div>
+
+    <div class="col-sm-4">
+      <div class="card">
+        <img class="card-img-top" src="https://housekey.themeseason.com/images/props/house-1/1-medium.jpg" alt="" />
+        <div class="card-body">
+          <h4 class="card-title">Comfortable family house</h4>
+          <p class="card-text">3rd Ave & James St, Seattle, WA 98104, USA</p>
+        </div>
+        <h5>$2,550,000</h5>
+        <span class="property-text">Property size </span>
+        <span class="feet-text">2100ft²</span>
+        <span class="property-text">Bedrooms </span><span class="feet-text">3</span>
+        <span class="property-text">Bathrooms</span><span class="feet-text"> 1</span>
+        <span class="property-text">Garages</span><span class="feet-text"> 1</span>
+        <span (click)="fav()" class="material-symbols-outlined" style="cursor: pointer">
+          favorite
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+<br /><br /><br /><br />
+
+<div class="container my-5">
+  <div class="text-center mb-5">
+    <h2 class="fw-bold section-title">HOT OFFER TODAY</h2>
+    <div class="title-line mx-auto"></div>
+  </div>
+
+  <div class="card property-card shadow-sm border-0 overflow-hidden">
+    <div class="row g-0">
+      <div class="col-lg-5 position-relative">
+        <img src="https://housekey.themeseason.com/images/props/flat-2/4-medium.jpg"
+          class="img-fluid h-100 object-fit-cover" alt="Property Image" />
+
+        <div class="position-absolute top-0 start-0 p-3 d-flex gap-2">
+          <span class="badge bg-danger rounded-1 py-2 px-3">HOT OFFER</span>
+          <span class="badge bg-warning text-dark rounded-1 py-2 px-3">NO FEES</span>
+        </div>
+
+
+
+        <div class="position-absolute bottom-0 start-0 p-3 d-flex gap-2 text-white bg-dark-transparent rounded-end">
+          <i class="bi bi-heart"></i>
+          <i class="bi bi-arrow-left-right"></i>
+        </div>
+      </div>
+
+      <div class="col-lg-7 p-4 p-md-5">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+          <h3 class="fw-bold mb-0">Spacious and warm flat</h3>
+        </div>
+
+        <p class="text-muted small mb-3">
+          <i class="bi bi-geo-alt-fill text-primary"></i> 55 W Jackson Blvd,
+          Chicago, IL 60604, USA
+        </p>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h4 id="text-green">$ 1,450,000</h4>
+
+        </div>
+
+        <p class="text-muted property-desc">
+          "This spacious and warm flat is designed to provide the perfect balance of comfort and style. With airy rooms,
+          abundant natural light, and cozy corners, it creates a welcoming atmosphere for you and your family. Every
+          detail is thoughtfully crafted to make living here both convenient and relaxing, turning this flat into more
+          than just a home — a place where memories are made."
+        </p>
+
+        <div class="row g-3 py-3 border-top border-bottom mb-4 text-muted small">
+          <div class="col-6 col-md-3">
+            Property size: <strong class="text-dark">1700 ft²</strong>
+          </div>
+          <div class="col-6 col-md-3">
+            Bedrooms: <strong class="text-dark">5</strong>
+          </div>
+          <div class="col-6 col-md-3">
+            Bathrooms: <strong class="text-dark">2</strong>
+          </div>
+          <div class="col-6 col-md-3">
+            Garages: <strong class="text-dark">2</strong>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="text-muted small">
+            <i class="bi bi-calendar3 me-1"></i> 12 October, 2016
+          </div>
+          <button class="btn btn-outline-secondary px-4 rounded-1 btn-sm fw-bold">
+            DETAILS
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<br /><br /><br /><br />
+<!-- services  -->
+<h3 id="service" class="montserrat">Our Services</h3>
+<div class="container">
+  <div class="row">
+    <div class="col-md-3">
+      <div class="card-set">
+        <span id="location" class="material-symbols-outlined">
+          location_on
+        </span>
+        <h5>Find places anywhere in the world</h5>
+        <p>
+          "Find places anywhere in the world with ease. Browse through a variety of homes, from cozy apartments to
+          modern flats.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card-set">
+        <span id="product" class="material-symbols-outlined">
+          contacts_product
+        </span>
+        <h5>We have agents with experience</h5>
+        <p>
+          "Discover homes around the globe. Whether it’s a city apartment or a peaceful countryside retreat, find a
+          place that feels just right for you."
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card-set">
+        <span id="home" class="material-symbols-outlined"> home </span>
+        <h5>Buy or rent beautiful properties</h5>
+        <p>
+          "Explore properties anywhere in the world. Comfortable, stylish, and ready to welcome you — find your ideal
+          home
+        </p>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card-set">
+        <span id="list" class="material-symbols-outlined">
+          format_list_bulleted
+        </span>
+        <h5>With agent account you can list properties</h5>
+        <p>
+          "From bustling cities to quiet towns, find the perfect place to live or stay. Anywhere in the world, your next
+          home awaits."
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<br /><br /><br />
+<!-- Our Services -->
+<!-- team memeber  -->
+<div class="client-content montserrat">
+  <h2>Our Clients</h2>
+  <br />
+  <h6>
+    Sed magna ipsum, ultricies sed sagittis nec, scelerisque eu libero. Donec at
+    metus ac eros accumsan semper.
+  </h6>
+</div>
+<div class="container imgaes">
+  <div class="row">
+    <div class="col-md-3">
+      <img src="https://housekey.themeseason.com/images/clients/retro.png" alt="" />
+    </div>
+    <div class="col-md-3">
+      <img src="https://housekey.themeseason.com/images/clients/king.png" alt="" />
+    </div>
+    <div class="col-md-3">
+      <img src="https://housekey.themeseason.com/images/clients/love.png" alt="" />
+    </div>
+    <div class="col-md-3">
+      <img src="https://housekey.themeseason.com/images/clients/easter.png" alt="" />
+    </div>
+  </div>
+</div>
+
+<br /><br /><br /><br />
+<footer class="footer text-white">
+  <div class="container py-5">
+    <!-- Newsletter -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h4 class="fw-bold">SUBSCRIBE OUR NEWSLETTER</h4>
+        <p class="mb-0">Stay up to date with our latest news and properties</p>
+      </div>
+
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Your email address..." [(ngModel)]="newsletterEmail" />
+          <button class="btn btn-primary" (click)="subscribe()">
+            SUBSCRIBE
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-secondary" />
+
+    <!-- Main Footer -->
+    <div class="row mt-4">
+      <!-- Company Info -->
+      <div class="col-md-4">
+        <h3 class="fw-bold mb-3"><i class="bi bi-key"></i> HouseKey</h3>
+
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum
+          perspiciatis cupiditate numquam odio explicabo accusantium deserunt
+          incidunt.
+        </p>
+
+        <p>
+          <i class="bi bi-geo-alt text-primary"></i> 2903 Avenue Z, Brooklyn, NY
+        </p>
+
+        <p><i class="bi bi-telephone text-primary"></i> (+100) 123 456 7890</p>
+
+        <p><i class="bi bi-envelope text-primary"></i> contacthousekey.com</p>
+
+        <p>
+          <i class="bi bi-clock text-primary"></i> Mon - Sun / 9:00AM - 8:00PM
+        </p>
+      </div>
+
+      <!-- Feedback Form -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">FEEDBACK</h4>
+        <p>We want your feedback about everything</p>
+
+        <form (ngSubmit)="submitFeedback()">
+          <input type="email" class="form-control mb-3" placeholder="E-mail" [(ngModel)]="feedback.email" name="email"
+            required />
+
+          <textarea class="form-control mb-3" rows="4" placeholder="Message for us*" [(ngModel)]="feedback.message"
+            name="message" required></textarea>
+
+          <button class="btn btn-primary">SUBMIT</button>
+        </form>
+      </div>
+
+      <!-- Map -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">OUR LOCATION</h4>
+
+        
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28204.517840349625!2d78.04835687431641!3d27.915327700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a4e0c7dba963%3A0x437759f02f96e394!2sOhad%20Homes%20Apartment!5e0!3m2!1sen!2sin!4v1771585881995!5m2!1sen!2sin"
+          width="100%" height="250"style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center py-3 border-top border-secondary">
+    Copyright © 2024 All Rights Reserved
+  </div>
+</footer>

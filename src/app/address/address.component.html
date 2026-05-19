@@ -1,0 +1,103 @@
+<div class="container-fluid">
+  <div class="row vh-100">
+    <!-- Sidebar -->
+    <div class="col-md-3 col-lg-2 bg-light p-0 shadow-sm">
+      <div class="p-3 border-bottom text-center">
+        <div class="avatar mb-2">
+          <img src="" alt="" />
+        </div>
+        <h5 class="fw-semibold">Emilio Verdines</h5>
+      </div>
+
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          <a routerLink="/profile">👤 Profile</a>
+        </li>
+        <li class="list-group-item">
+          <a routerLink="/properties">📋 My Properties</a>
+        </li>
+
+        <li class="list-group-item active-item">
+          <a routerLink="/favourite">❤️ Favorites</a>
+        </li>
+        <li class="list-group-item">➕ Submit Property</li>
+        <li class="list-group-item">⏻ Logout</li>
+      </ul>
+    </div>
+    <!-- maincontent -->
+    <div class="col-md-9 col-lg-10 p-4 bg-white">
+      <div class="container">
+        <div class="address-card">
+          <h3 class="montserrat">ADDRESS</h3>
+          <div class="form-floating mb-3">
+            <input
+              type="text"
+              class="form-control"
+              id="floatingInput"
+              value="611 W 180th St, New York, NY 10033, USA"
+              placeholder=""
+            />
+            <label for="floatingInput">*Location</label>
+          </div>
+          <br /><br />
+          <iframe
+            id="map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3018.036488819188!2d-73.9377525241499!3d40.849122671373316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f41fcdd84b67%3A0xcdd24e0e8a9c2231!2s611%20W%20180th%20St%2C%20New%20York%2C%20NY%2010033%2C%20USA!5e0!3m2!1sen!2sin!4v1771475081760!5m2!1sen!2sin"
+            width="800"
+            height="250"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <br /><br />
+
+          <div class="row g-2">
+            <div class="col-md">
+              <div class="form-floating">
+                <input
+                  type="number"
+                  class="form-control"
+                  id="floatingInputGrid"
+                  placeholder="name@example.com"
+                  value=""
+                />
+                <label for="floatingInputGrid">Zip Code</label>
+              </div>
+            </div>
+            <div class="col-md">
+              <div class="form-floating">
+                <select
+                  class="form-select"
+                  id="floatingSelectGrid"
+                  aria-label="Floating label select example"
+                >
+                  <option selected>NewYork</option>
+                  <option value="1">Chicago</option>
+                  <option value="2">Los Angeles</option>
+                  <option value="3">Seattle</option>
+                </select>
+                <label for="floatingSelectGrid">*City</label>
+              </div>
+            </div>
+          </div>
+
+          <br /><br />
+          <div class="form-floating">
+            <select
+              class="form-select"
+              id="floatingSelect"
+              aria-label="Floating label select example"
+            >
+              <option selected>Astoria</option>
+              <option value="1">Midtown</option>
+              <option value="2">Chinatown</option>
+              <option value="3">LikaTown</option>
+            </select>
+            <label for="floatingSelect">*Neighborhood</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

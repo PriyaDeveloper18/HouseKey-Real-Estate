@@ -1,0 +1,198 @@
+<div class="modal-overlay" *ngIf="isVisible">
+  <div class="modal-content">
+    <h2>Welcome! 👋</h2>
+    <p>Please LogIn!</p>
+    <hr class="divider">
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input 
+        type="email" 
+        id="email" 
+        [(ngModel)]="userData.email" 
+        placeholder="example@mail.com"
+        class="input-field">
+    </div>
+
+    <div class="form-group">
+      <label for="profession">Profession</label>
+      <select id="profession" [(ngModel)]="userData.profession" class="input-field">
+        <option value="" disabled selected>Select your profession</option>
+        <option value="developer">Developer</option>
+        <option value="designer">Designer</option>
+        <option value="student">Student</option>
+      </select>
+    </div>
+
+    <button 
+      (click)="handleEnterSite()" 
+      class="enter-btn"
+      [disabled]="!userData.email || !userData.profession">
+      Enter Site
+    </button>
+  </div>
+</div>
+<div class="container-fluid">
+  <div class="row vh-100">
+    <!-- Sidebar -->
+    <div class="col-md-3 col-lg-2 bg-light p-0 shadow-sm">
+      <div class="p-3 border-bottom text-center">
+        <div class="avatar mb-2">
+          <img src="" alt="" />
+        </div>
+        <h5 class="fw-semibold">Emilio Verdines</h5>
+      </div>
+
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          <a routerLink="/profile">👤 Profile</a>
+        </li>
+        <li class="list-group-item">
+          <a routerLink="/properties">📋 My Properties</a>
+        </li>
+
+        <li class="list-group-item active-item">
+          <a routerLink="/favourite">❤️ Favorites</a>
+        </li>
+        <li class="list-group-item">➕ Submit Property</li>
+        <li class="list-group-item">⏻ Logout</li>
+      </ul>
+    </div>
+    <!-- main-content -->
+    <div class="col-md-9 col-lg-10 p-4 bg-white">
+      <div class="container bg-light py-5">
+        <div class="card border-0 shadow-sm p-4">
+          <form #myForm="ngForm" (ngSubmit)="btnclear(myForm)">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <h4 class="text-secondary mb-4">Account details</h4>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="floatingName"
+                    name="name"
+                    ngModel
+                    required
+                    #name="ngModel"
+                    placeholder="Name*"
+                  />
+                  <label for="floatingName">Name*</label>
+
+                  <div *ngIf="name.invalid && (name.dirty || name.touched)">
+                    <small
+                      class="text-danger"
+                      *ngIf="name.errors?.['required']"
+                    >
+                      Name is required.
+                    </small>
+                  </div>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="floatingEmail"
+                    name="email"
+                    ngModel
+                    required
+                    email
+                    #email="ngModel"
+                    placeholder="Email*"
+                  />
+                  <label for="floatingEmail">Email*</label>
+                  <div *ngIf="email.invalid && (email.dirty || email.touched)">
+                    <small
+                      class="text-danger"
+                      *ngIf="email.errors?.['required']"
+                      >Email is required.</small
+                    >
+                    <small class="text-danger" *ngIf="email.errors?.['email']"
+                      >Please enter a valid email.</small
+                    >
+                  </div>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="floatingPhone"
+                    name="phone"
+                    ngModel
+                    required
+                    #phone="ngModel"
+                    placeholder="Phone*"
+                  />
+                  <label for="floatingPhone">Phone*</label>
+                  <div *ngIf="phone.invalid && (phone.dirty || phone.touched)">
+                    <small
+                      class="text-danger"
+                      *ngIf="phone.errors?.['required']"
+                      >Phone number is required.</small
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <h4 class="text-secondary mb-4">Password change</h4>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="floatingCurrent"
+                    name="currentpassword"
+                    placeholder="Current Password*"
+                    [(ngModel)]="userPasswords.current"
+                    required
+                  />
+                  <label for="floatingCurrent">Current Password*</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="floatingNew"
+                    name="newpassword"
+                    placeholder="New Password*"
+                    [(ngModel)]="userPasswords.new"
+                    required
+                  />
+                  <label for="floatingNew">New Password*</label>
+                </div>
+
+                <div class="form-floating mb-3">
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="floatingConfirm"
+                    name="confirmpassword"
+                    placeholder="Confirm New Password*"
+                    [(ngModel)]="userPasswords.confirm"
+                    required
+                  />
+                  <label for="floatingConfirm">Confirm New Password*</label>
+                </div>
+
+                <div class="text-end mt-4">
+                  <button
+                    type="submit"
+                    class="btn btn-primary px-4 py-2"
+                    style="background-color: #007bff; border: none"
+                  >
+                    Submit
+                  </button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+<div class="register-container">
+  <h2>REGISTER</h2>
+  <p class="signin-link">
+    Already have an account? <a routerLink="/signup">Sign in!</a>
+  </p>
+
+  <form>
+    <select class="form-select" aria-label="Default select example">
+      <option selected>UserType</option>
+      <option value="1">Agent</option>
+      <option value="2">Agency</option>
+      <option value="3">Buyer</option>
+    </select>
+    <br />
+    <div class="form-floating mb-3">
+      <input
+        type="text"
+        class="form-control"
+        id="floatingInput"
+        placeholder=""
+      />
+      <label for="floatingInput">Username</label>
+    </div>
+
+    <div class="form-floating mb-3">
+      <input
+        type="email"
+        class="form-control"
+        id="floatingInput"
+        placeholder="name@example.com"
+      />
+      <label for="floatingInput">Email address</label>
+    </div>
+
+    <div class="form-floating">
+      <input
+        type="password"
+        class="form-control"
+        id="floatingPassword"
+        placeholder="Password"
+      />
+      <label for="floatingPassword">Password</label>
+    </div>
+    <br />
+    <button type="button" class="btn btn-primary">CREATE AN ACCOUNT</button>
+    <hr />
+    <span
+      >By clicking the "Create an Account" button you agree with our
+      <a href="#">Term and Condtion</a></span
+    >
+  </form>
+</div>

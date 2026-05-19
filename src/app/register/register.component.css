@@ -1,0 +1,14 @@
+.register-container{
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    width: 30%;
+    margin-left: 35%;
+    margin-top: 30px;
+    padding: 37px;
+}
+a{
+    text-decoration: none;
+}

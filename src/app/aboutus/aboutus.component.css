@@ -1,0 +1,117 @@
+.footer {
+  background: url('/assets/footer-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+input,
+textarea {
+  background: transparent !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ccc;
+}
+
+/* *********************************** */
+.main-header {
+  text-align: center;
+  margin-top: 70px;
+}
+
+.main-header h1 {
+  font-size: 2.5rem;
+  color: #3b6b45;
+  /* dark green */
+  margin-bottom: 10px;
+}
+
+.main-header .tagline {
+  font-size: 1.2rem;
+  color: #8b5e3c;
+  /* brown accent */
+}
+
+.our-story-section {
+  background-color: #fdf8f3;
+  /* light cream */
+  padding: 60px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card {
+  background-color: #fffaf0;
+  /* soft cream */
+  border-left: 6px solid #8b5e3c;
+  /* brown accent */
+  border-radius: 10px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 1.8rem;
+  color: #3b6b45;
+  /* dark green */
+  margin-bottom: 15px;
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #5c4a3b;
+  /* medium brown */
+}
+
+@media (max-width: 768px) {
+  .card-title {
+    font-size: 1.5rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  .card-img {
+    height: 180px;
+  }
+}
+.navbar-nav .nav-link {
+  color: gray;          /* default color */
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link.active-link {
+  color: green;          /* active page ka color */
+  font-weight: bold;
+  border-bottom: 2px solid brown;  /* optional underline effect */
+}

@@ -1,0 +1,99 @@
+body {
+  background-color: #f5f6f8;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  margin: auto;
+}
+
+
+.list-group-item {
+ border: none;
+  padding: 15px 15px;
+  cursor: pointer;
+  margin-left: 0 !important;
+}
+
+.list-group-item:hover {
+  background-color: #f1f1f1;
+}
+
+.card {
+  border-radius: 10px;
+}
+a {
+  text-decoration: none;
+  color:  #212529;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  box-shadow: 0px 0px 15px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.divider {
+  border: 0.5px solid #333;
+  margin: 1.5rem 0;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: white;
+  color: #333;
+  outline: none;
+}
+
+.enter-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0b57d0; /* Google Blue color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enter-btn:disabled {
+  background: #444;
+  cursor: not-allowed;
+}

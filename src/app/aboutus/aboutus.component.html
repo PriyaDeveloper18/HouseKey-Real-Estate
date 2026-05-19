@@ -1,0 +1,164 @@
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container-fluid">
+    <img src="assets/images/logo1.png" alt="logo" id="logo" />
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+     <ul class="navbar-nav mx-auto mb-2 mb-lg-0 montserrat">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active-link"
+            [routerLinkActiveOptions]="{ exact: true }">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/aboutus" routerLinkActive="active-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/mainproperty" routerLinkActive="active-link">Properties</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact" routerLinkActive="active-link">Contact Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Pages
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" routerLink="/signup" routerLinkActive="active-link">SignUp</a></li>
+            <li><a class="dropdown-item" routerLink="/register" routerLinkActive="active-link">Register</a></li>
+            <li><a class="dropdown-item" href="#">Pricing</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <p id="fav-edit" routerLink="/profile" style="cursor: pointer">
+          LogIn
+        </p>
+
+        <button class="btn btn-outline-success" (click)="submit()" type="submit">
+          Submitted
+        </button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- Main Heading -->
+<div class="main-header">
+  <h1>ABOUT US</h1>
+  <p class="tagline">We help you find your House Key</p>
+</div>
+<!-- Main Heading -->
+<section class="our-story-section">
+  <div class="container">
+    <div class="card">
+      <h2 class="card-title">Our Story</h2>
+      <p class="card-text">
+        At House Key, we believe that every home tells a story. From cozy apartments to luxurious villas, our mission
+        is to help people find spaces that truly feel like home. Our team is dedicated to making property search
+        simple, transparent, and enjoyable.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">About Company</h2>
+      <p class="card-text">
+        House Key is a leading real estate platform committed to connecting buyers, sellers, and renters efficiently.
+        We provide comprehensive listings, expert advice, and personalized services tailored to each client’s needs.
+        Our goal is not just to find a property, but to create a positive experience where every interaction is
+        reliable, honest, and supportive.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Vision</h2>
+      <p class="card-text">
+        Our vision is to redefine the way people experience real estate. We aim to build a platform where finding a
+        home is effortless, informed, and enjoyable. By leveraging innovation and deep market insights, we aspire to
+        become the most trusted and user-friendly real estate service, helping everyone find the place they can truly
+        call “home.”
+      </p>
+    </div>
+  </div>
+</section>
+<br /><br />
+<footer class="footer text-white">
+  <div class="container py-5">
+    <!-- Newsletter -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h4 class="fw-bold">SUBSCRIBE OUR NEWSLETTER</h4>
+        <p class="mb-0">Stay up to date with our latest news and properties</p>
+      </div>
+
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Your email address..." [(ngModel)]="newsletterEmail" />
+          <button class="btn btn-primary" (click)="subscribe()">
+            SUBSCRIBE
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-secondary" />
+
+    <!-- Main Footer -->
+    <div class="row mt-4">
+      <!-- Company Info -->
+      <div class="col-md-4">
+        <h3 class="fw-bold mb-3"><i class="bi bi-key"></i> HouseKey</h3>
+
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum
+          perspiciatis cupiditate numquam odio explicabo accusantium deserunt
+          incidunt.
+        </p>
+
+        <p>
+          <i class="bi bi-geo-alt text-primary"></i> 2903 Avenue Z, Brooklyn, NY
+        </p>
+
+        <p><i class="bi bi-telephone text-primary"></i> (+100) 123 456 7890</p>
+
+        <p><i class="bi bi-envelope text-primary"></i> contacthousekey.com</p>
+
+        <p>
+          <i class="bi bi-clock text-primary"></i> Mon - Sun / 9:00AM - 8:00PM
+        </p>
+      </div>
+
+      <!-- Feedback Form -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">FEEDBACK</h4>
+        <p>We want your feedback about everything</p>
+
+        <form (ngSubmit)="submitFeedback()">
+          <input type="email" class="form-control mb-3" placeholder="E-mail" [(ngModel)]="feedback.email" name="email"
+            required />
+
+          <textarea class="form-control mb-3" rows="4" placeholder="Message for us*" [(ngModel)]="feedback.message"
+            name="message" required></textarea>
+
+          <button class="btn btn-primary">SUBMIT</button>
+        </form>
+      </div>
+
+      <!-- Map -->
+      <div class="col-md-4">
+        <h4 class="fw-bold mb-3">OUR LOCATION</h4>
+
+         <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28204.517840349625!2d78.04835687431641!3d27.915327700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a4e0c7dba963%3A0x437759f02f96e394!2sOhad%20Homes%20Apartment!5e0!3m2!1sen!2sin!4v1771585881995!5m2!1sen!2sin"
+          width="100%" height="250"style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom -->
+  <div class="text-center py-3 border-top border-secondary">
+    Copyright © 2024 All Rights Reserved
+  </div>
+</footer>

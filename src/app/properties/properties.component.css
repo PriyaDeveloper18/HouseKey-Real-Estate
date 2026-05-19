@@ -1,0 +1,64 @@
+body {
+  background-color: #f5f6f8;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  background-color: #e0e0e0;
+  border-radius: 50%;
+  margin: auto;
+}
+
+
+.list-group-item {
+ border: none;
+  padding: 15px 15px;
+  cursor: pointer;
+  margin-left: 0 !important;
+}
+
+.list-group-item:hover {
+  background-color: #f1f1f1;
+}
+
+.card {
+  border-radius: 10px;
+}
+a {
+  text-decoration: none;
+  color: #212529;
+}
+#edit-btns {
+  color: blue;
+  cursor: pointer;
+}
+.footer {
+  background: url("/assets/footer-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.footer .container {
+  position: relative;
+  z-index: 2;
+}
+input,
+textarea {
+  background: transparent !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #ccc;
+}

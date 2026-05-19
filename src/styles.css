@@ -1,0 +1,280 @@
+/* You can add global styles to this file, and also import other style files */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ul {
+  margin-left: 35%;
+} */
+img,
+svg {
+  vertical-align: middle;
+  width: 40%;
+}
+
+#logo {
+  width: 8%;
+}
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.monda {
+  font-family: "Monda", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+#home-nav {
+  color: #1976d2;
+  padding-right: 20px;
+}
+
+.cardbody {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  position: relative;
+  border-style: solid;
+  border-width: 0;
+  box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  margin-top: 80px;
+  border-radius: 20px;
+  height: 189px;
+  width: 65%;
+  margin-left: 15%;
+}
+
+#clearbtn {
+  margin-left: 35%;
+  margin-top: 3%;
+  margin-bottom: 2%;
+  margin-right: 30px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+#adbtn {
+  padding-left: 40px;
+  margin-top: 3%;
+  padding-right: 40px;
+  margin-bottom: 2%;
+  background-color: #8d6238;
+}
+
+select {
+  margin-top: 17px;
+}
+
+p {
+  color: grey;
+}
+
+h5 {
+  color: #1976d2;
+  margin-left: 20px;
+}
+
+.property-text {
+  color: rgb(41, 41, 41);
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.feet-text {
+  margin-left: 80%;
+  margin-top: -6%;
+  margin-bottom: 20px;
+}
+
+.about-content {
+  text-align: center;
+  color: black;
+  margin-top: 60px;
+}
+
+/* .mid-content {
+  text-align: center;
+  box-sizing: border-box;
+  position: relative;
+  border-style: solid;
+  border-width: 0;
+  box-shadow: 0px 17px 20px 10px rgba(0, 0, 0, 0.3);
+  width: 80%;
+  margin-left: 140px;
+  margin-top: 50px;
+  padding: 29px;
+  line-height: 30px;
+} */
+
+.mid-content h6 {
+  line-height: 30px;
+}
+
+#back-image {
+  width: 100%;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* .content {
+  position: absolute;
+  top: 45%;
+  left: 35%;
+  color: white;
+  font-size: 10px;
+  text-transform: uppercase;
+  padding: 0 16px;
+} */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  color: azure;
+}
+
+.hero-buttons :hover {
+  background-color: lightblue;
+}
+
+.video-section {
+  height: 80vh;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+#btn1 {
+  margin-right: 87px;
+
+  margin-top: 95px;
+}
+
+#btn2 {
+  margin-left: 195px;
+  margin-top: -60px;
+}
+
+#glass-img {
+  width: 100%;
+  height: 40%;
+}
+
+#fav-edit {
+  margin-top: 5px;
+  margin-right: 50px;
+  font-size: 20px;
+  color: black;
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 20px;
+  }
+
+  #logo {
+    width: 120px;
+    max-width: 100%;
+  }
+
+  .mid-content {
+    margin-left: -2px;
+    padding: 9px;
+    line-height: 23px;
+    width: 100%;
+  }
+
+  #adbtn {
+    padding-left: 23px;
+    margin-top: -15%;
+    padding-right: 23px;
+    margin-bottom: 14%;
+    margin-left: 152px;
+  }
+
+  #clearbtn {
+    margin-left: -1%;
+    margin-top: 18%;
+    margin-bottom: 2%;
+    margin-right: 30px;
+    padding-left: 23px;
+    padding-right: 23px;
+  }
+
+  .cardbody {
+    width: 100%;
+    /* Mobile par poori width */
+    margin-left: 0;
+    height: auto;
+  }
+
+  h5 {
+    font-size: 40px;
+  }
+
+  .imgaes {
+    margin-left: 85px;
+    padding-bottom: 30px;
+  }
+
+  .form-control[_ngcontent-ng-c2526510050] {
+    width: 130%;
+  }
+
+  .signin-container[_ngcontent-ng-c2526510050] {
+    padding: 24px;
+    width: 85%;
+    margin-left: 9%;
+    margin-top: 5%;
+  }
+
+  .register-container[_ngcontent-ng-c3688492481] {
+    width: 91%;
+    margin-left: 5%;
+  }
+}
+
+.navbar-nav .nav-link {
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #4e86be77;
+  color: #0d6efd !important;
+  border-radius: 5px;
+}
